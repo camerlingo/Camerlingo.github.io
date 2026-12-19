@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/Manoa-Maintenance.webp
+image: img/Manoa-Maintenance.png
 title: "Manoa Maintenence"
 date: 2026
 published: true
