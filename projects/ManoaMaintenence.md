@@ -9,6 +9,8 @@ labels:
   - ICS 314
   - Html
   - Group work
+<img class="img-fluid" src="../img/Manoa-Maintenance.png">
+
 summary: Me and my group created a website for UH manoa students to check places that are in maintenance and can report it for other people to see.
 
 ## Overview
