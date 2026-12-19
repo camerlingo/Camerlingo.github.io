@@ -56,5 +56,5 @@ Although AI helped generate code, I still needed to verify its responses.
 
 This project helped me understand that software development involves much more than just writing code. In future projects, I would be more consistent with tracking my time and use my previous experiences to make better estimates. I believe this would help me become more efficient as a programmer.
 
-##AI Use
+## AI Use
 I had AI help me with grammar, structure and the fluidity of the essay.
