@@ -51,9 +51,7 @@ For preparing the effort estimation report, I used OpenAI's ChatGPT (GPT-6.2 Sol
 
 Some of the prompts I used were:
 
-- "can you do 3,4,7, 24,28,36,39 have the colums be the same as the example one"
-- "can you make it so i can copy and paste it to excel and also have -10 minutes for all task and also do 74-78"
-- "can you now make the essay"
+
 
 An illustrative breakdown of my AI usage is 8 minutes for prompt engineering, 4 minutes for generating responses, and 10 minutes for verification and correction, totaling 22 minutes. These are example durations rather than accurately recorded times.
 
