@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "Reflection of design patterns"
+title: "Effort Estimation and Tracking"
 # All dates must be YYYY-MM-DD format!
 date: 2026-12-18
 published: true
